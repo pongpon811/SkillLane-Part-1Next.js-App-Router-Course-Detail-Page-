@@ -1,0 +1,51 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #c8c8c8 25%, #dcdcdc 37%, #c8c8c8 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+  border-radius: 8px;
+}
+
+.thumbnail {
+  width: 100%;
+  aspect-ratio: 800 / 450;
+  border-radius: 12px;
+}
+
+.title {
+  margin-top: 1.5rem;
+  height: 2rem;
+  width: 70%;
+}
+
+.price {
+  margin-top: 0.75rem;
+  height: 1.5rem;
+  width: 30%;
+}
+
+.line {
+  margin-top: 1rem;
+  height: 1rem;
+  width: 100%;
+}
+
+.lineShort {
+  margin-top: 1rem;
+  height: 1rem;
+  width: 50%;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0 50%;
+  }
+}

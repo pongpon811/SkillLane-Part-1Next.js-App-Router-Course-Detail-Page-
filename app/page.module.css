@@ -1,0 +1,80 @@
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 4rem;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin-top: 0.5rem;
+  color: #666;
+}
+
+.grid {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 0.75rem;
+}
+
+.card {
+  display: block;
+  padding: 1rem;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 600;
+  text-decoration: none;
+  color: #111;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+
+.card:hover {
+  border-color: #0070f3;
+  background-color: #f5f9ff;
+}
+
+.extra {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e5e5e5;
+}
+
+.linkList {
+  margin-top: 0.75rem;
+  padding-left: 1.25rem;
+}
+
+.linkList li {
+  margin-top: 0.5rem;
+}
+
+.linkList a {
+  color: #0070f3;
+}
+
+@media (prefers-color-scheme: dark) {
+  .subtitle {
+    color: #999;
+  }
+
+  .card {
+    border-color: #333;
+    color: #ededed;
+  }
+
+  .card:hover {
+    border-color: #3391ff;
+    background-color: #0a1a2e;
+  }
+
+  .extra {
+    border-color: #333;
+  }
+}
